@@ -289,3 +289,7 @@ p { text-align: left; }
 .hero-art { border: 0; border-radius: 0; background: none; padding: 0; }
 .hero h1.hero-identity { font-size: clamp(20px, 2.3vw, 29px); line-height: 1.5; color: var(--qp-accent); margin-bottom: 24px; }
 .research-category-description { color: var(--qp-muted); max-width: none; margin: -12px 0 32px; }
+
+.skills-detail > div { margin: 20px 0; padding: 20px; background: var(--qp-surface); border: 1px solid var(--qp-line); border-radius: 8px; }
+.skills-detail dt { font-weight: 600; }
+.skills-detail dd { margin: 10px 0 0; color: var(--qp-muted); }
