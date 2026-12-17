@@ -70,8 +70,8 @@ redirect_from:
 
 <section class="home-section" aria-labelledby="writing-title">
   <div class="section-heading">
-    <div><p class="eyebrow">Notes from the workflow</p><h2 id="writing-title">Writing & tools.</h2></div>
-    <a class="text-link" href="{{ '/writing/' | relative_url }}">Browse writing and tools →</a>
+    <div><p class="eyebrow">Skills in practice</p><h2 id="writing-title">Skills & experience.</h2></div>
+    <a class="text-link" href="{{ '/skills/' | relative_url }}">Explore skills & experience</a>
   </div>
   <div class="theme-grid">
     {% for post in site.posts limit:2 %}
