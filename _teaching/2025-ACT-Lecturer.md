@@ -1,5 +1,5 @@
 ---
-title: "ACT Lecturer"
+title: "Applied Computer Technologies"
 collection: teaching
 type: "Practical Classes"
 permalink: /teaching/2025-ACT-Lecturer

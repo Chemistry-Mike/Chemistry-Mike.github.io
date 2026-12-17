@@ -1,5 +1,5 @@
 ---
-title: "Calculus and Statistics Teaching Assistant"
+title: "Applied Mathematics for Pharmacy"
 collection: teaching
 type: "Teaching Assistant"
 permalink: /teaching/2025-Mathematics

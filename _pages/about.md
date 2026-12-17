@@ -10,8 +10,7 @@ redirect_from:
 ---
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
-    <p class="eyebrow hero-identity">Michael Bakker · Bioinformatics & Pharmaceuticals</p>
-    <h1 id="home-title">Understanding proteins<br><em>in motion.</em></h1>
+    <h1 id="home-title" class="hero-identity">Michael Bakker · Bioinformatics & Pharmaceuticals</h1>
     <p class="lede">I explore new possibilities for drug discovery by modeling disordered proteins, orphan nuclear receptors, and peptidomimetics—bringing molecular insight to challenging pharmaceutical questions.</p>
     <p class="hero-affiliation">Postdoctoral researcher · Charles University, Czech Republic</p>
     <div class="actions">
@@ -19,18 +18,9 @@ redirect_from:
       <a class="action secondary" href="{{ '/publications/' | relative_url }}">View Publications</a>
     </div>
   </div>
-  <figure class="hero-art hero-slideshow" aria-label="Research illustrations" aria-roledescription="carousel">
-    <div class="hero-slides">
-      {% for slide in site.data.hero_images %}{% assign slide_preview = site.data.image_previews[slide.image] | default: slide.image %}
-      <img class="hero-slide{% if forloop.first %} is-active{% endif %}" src="{{ '/images/' | append: slide_preview | relative_url }}" alt="{{ slide.alt | escape }}"{% if forloop.first %} fetchpriority="high"{% else %} aria-hidden="true"{% endif %}>
-      {% endfor %}
-    </div>
-    <p class="sr-only" data-slide-status role="status" aria-live="polite" aria-atomic="true"></p>
-    <div class="hero-slide-controls" hidden>
-      <button type="button" data-slide="previous" aria-label="Previous research illustration">Previous</button>
-      <button type="button" data-slide="pause">Pause slideshow</button>
-      <button type="button" data-slide="next" aria-label="Next research illustration">Next</button>
-    </div>
+  <figure class="hero-art" aria-label="Research illustration">
+    {% assign slide = site.data.hero_images.first %}{% assign slide_preview = site.data.image_previews[slide.image] | default: slide.image %}
+    <img src="{{ '/images/' | append: slide_preview | relative_url }}" alt="{{ slide.alt | escape }}" fetchpriority="high">
   </figure>
 </section>
 
