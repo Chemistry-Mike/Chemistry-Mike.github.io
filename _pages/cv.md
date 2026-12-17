@@ -63,7 +63,7 @@ Research Experience and Internships
 
 Work Experience
 ======
-* **ACT Lecturer**
+* **Applied Computer Technologies**
   * Charles University, Hradec Králové, CZ, 2025–2026
   * Taught practical classes on utilizing simple publicly available office tools for computations and data presentations.
 
