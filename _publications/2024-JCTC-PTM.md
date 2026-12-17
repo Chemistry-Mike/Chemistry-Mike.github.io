@@ -14,6 +14,7 @@ authors:
   - "Oskar Svensson"
   - "Henrik V. Sørensen"
   - "Marie Skepö"
+publication_theme: "Protein dynamics"
 ---
 
 [See Publication Here.](https://pubs.acs.org/doi/10.1021/acs.jctc.4c00570)

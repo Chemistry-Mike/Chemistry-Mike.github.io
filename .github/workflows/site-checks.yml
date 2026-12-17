@@ -1,0 +1,21 @@
+name: Website checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - run: python3 scripts/test_check_site.py
+      - run: python3 scripts/check_site.py _site
+      - run: python3 scripts/check_p53_poster.py --site _site
+      - run: sudo apt-get update && sudo apt-get install -y imagemagick
+      - run: python3 scripts/verify_poster_qr.py

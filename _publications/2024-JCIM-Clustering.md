@@ -17,6 +17,7 @@ authors:
   - "Jakub Stošek"
   - "Lars A. Bratholm"
   - "Jana Pavlíková Přecechtělová"
+publication_theme: "Computational methods"
 ---
 
 [See Publication Here.](https://pubs.acs.org/doi/10.1021/acs.jcim.4c00809)

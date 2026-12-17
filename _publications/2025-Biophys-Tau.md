@@ -14,6 +14,7 @@ authors:
   - "Michael Bakker"
   - "Krishnendu Bera"
   - "Jana Pavlíková Přecechtělová"
+publication_theme: "Protein dynamics"
 ---
 
 [See Publication Here.](https://pubmed.ncbi.nlm.nih.gov/41035200/)

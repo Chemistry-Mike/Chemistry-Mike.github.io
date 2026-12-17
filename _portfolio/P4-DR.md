@@ -5,6 +5,11 @@ collection: portfolio
 related_publications:
   - /publication/2024-JCIM-Clustering
   - /publication/2024-JCIM-Decomp
+content_updated: "2026-12-17"
+research_question: "How can smaller molecular ensembles retain useful structural information?"
+approach_summary: "Dimensionality reduction, clustering, and evaluation of ensemble-averaged NMR predictions."
+evidence_summary: "Published studies examine representative ensembles and decomposition of conformational distributions. Their performance depends on the system and observable."
+description: "How can smaller molecular ensembles retain useful structural information? Dimensionality reduction, clustering, and evaluation of ensemble-averaged NMR predictions."
 ---
 
 ## Project Goal: Designing Tractable Conformational Ensembles for IDPs

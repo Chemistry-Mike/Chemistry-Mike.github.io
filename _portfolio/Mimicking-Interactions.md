@@ -2,6 +2,11 @@
 title: "Mimicking Protein Interactions"
 collection: portfolio
 nav_section: Research
+content_updated: "2026-12-17"
+research_question: "Which protein interactions are important to reproduce in a peptidomimetic?"
+approach_summary: "Connecting protein interaction modeling with peptide-inspired design questions."
+evidence_summary: "Ongoing research direction; the page makes no claim of validated binding or therapeutic efficacy."
+description: "Which protein interactions are important to reproduce in a peptidomimetic? Connecting protein interaction modeling with peptide-inspired design questions."
 ---
 
 ## Research focus

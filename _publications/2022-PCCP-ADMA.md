@@ -15,6 +15,7 @@ authors:
   - "Hugo Semrád"
   - "Vojtěch Zapletal"
   - "Jana Pavlíková Přecechtělová"
+publication_theme: "Computational methods"
 ---
 
 This work presents an improved computational scheme for calculating NMR chemical shifts in intrinsically disordered proteins. The scheme couples molecular dynamics simulations with density functional theory calculations and incorporates partial geometry optimization and machine-learning based cluster analysis. Results show that the scheme can produce accurate CS calculations with reduced computational cost compared to conventional methods. 

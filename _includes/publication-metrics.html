@@ -7,5 +7,5 @@
     <div class="metric-card"><dt>H-index</dt><dd>{{ metrics.h_index }}<span>Google Scholar · All time</span></dd></div>
     <div class="metric-card"><dt>Citations</dt><dd>{{ metrics.citations }}<span>Google Scholar · All time</span></dd></div>
   </dl>
-  <p class="metrics-note">Citation metrics last checked <time datetime="{{ metrics.last_checked }}">{{ metrics.last_checked | date: '%B %-d, %Y' }}</time>. <a href="{{ site.author.googlescholar }}">View Google Scholar ↗</a></p>
+  <p class="metrics-note">Author-supplied Google Scholar snapshot dated <time datetime="{{ metrics.last_checked }}">{{ metrics.last_checked | date: '%B %-d, %Y' }}</time>. <a href="{{ site.author.googlescholar }}">View Google Scholar ↗</a></p>
 </section>

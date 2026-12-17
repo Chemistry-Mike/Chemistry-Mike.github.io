@@ -2,6 +2,11 @@
 title: "Targeting Orphan Nuclear Receptors for Novel Therapies"
 excerpt: "Utilizing virtual screening, molecular dynamics, and free energy calculations to discover and optimize ligands for orphan nuclear receptors (e.g., NR2F family) with the goal of developing first-in-class targeted therapies.<br/><img src='/images/Front3-ONR.png'>"
 collection: portfolio
+content_updated: "2026-12-17"
+research_question: "How can computational modeling guide investigation of orphan nuclear receptors?"
+approach_summary: "Molecular recognition analysis, virtual screening, and simulation-based evaluation of receptor interactions."
+evidence_summary: "The public overview presents research goals and modeling strategies rather than a validated therapeutic candidate."
+description: "How can computational modeling guide investigation of orphan nuclear receptors? Molecular recognition analysis, virtual screening, and simulation-based evaluation of receptor interactions."
 ---
 
 ## Project Goal: Discovery of Ligands for Orphan Nuclear Receptors (ONRs)

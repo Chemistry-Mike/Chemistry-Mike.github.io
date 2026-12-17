@@ -2,6 +2,11 @@
 title: "Research Project: DNA Binding Domains"
 excerpt: "Computational and biophysical investigation into nuclear receptor and p53 DNA binding interfaces for targeted drug development.<br/><img src='/images/P1-DBD-Search-noBG.png'>"
 collection: portfolio
+content_updated: "2026-12-17"
+research_question: "Which features of protein\u2013DNA interfaces could inform pharmaceutical research?"
+approach_summary: "Structural modeling and computational investigation of DNA-binding interfaces."
+evidence_summary: "This page describes the research direction and proposed analyses. No completed therapeutic validation is claimed."
+description: "Which features of protein\u2013DNA interfaces could inform pharmaceutical research? Structural modeling and computational investigation of DNA-binding interfaces."
 ---
 
 <div style="text-align: center;">

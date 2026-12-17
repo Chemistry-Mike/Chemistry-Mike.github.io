@@ -4,6 +4,11 @@ excerpt: "Investigating the structural dynamics of proline-rich domains (PRDs) i
 collection: portfolio
 related_publications:
   - /publication/2025-Biophys-Tau
+content_updated: "2026-12-17"
+research_question: "How do proline-rich regions participate in protein interactions?"
+approach_summary: "Molecular dynamics and analysis of structural flexibility and molecular contacts."
+evidence_summary: "The linked Tau/BIN1 study examines how phosphorylation changes interactions. This project also discusses proline-rich regions in p53."
+description: "How do proline-rich regions participate in protein interactions? Molecular dynamics and analysis of structural flexibility and molecular contacts."
 ---
 
 <div style="text-align: center;">

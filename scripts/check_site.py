@@ -18,6 +18,20 @@ class Links(HTMLParser):
             if key in ('href', 'src') and value:
                 self.urls.append(value)
 
+def target_exists(root, page, url):
+    """Resolve files, directory indexes, and GitHub Pages extensionless HTML URLs."""
+    parts = urlsplit(url)
+    if parts.scheme or parts.netloc or not parts.path:
+        return True
+    path = unquote(parts.path)
+    target = root / path.lstrip('/') if path.startswith('/') else page.parent / path
+    if target.is_file() or (target / 'index.html').is_file():
+        return True
+    # Pages serves /publication/name from publication/name.html. Do not
+    # apply that fallback to missing images, downloads, or directory URLs.
+    return not path.endswith('/') and not target.suffix and Path(str(target) + '.html').is_file()
+
+
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else '_site').resolve()
     if not (root / 'index.html').is_file():
@@ -38,11 +52,7 @@ def main():
         parser = Links()
         parser.feed(page.read_text())
         for url in parser.urls:
-            parts = urlsplit(url)
-            if parts.scheme or parts.netloc or not parts.path:
-                continue
-            target = (root / unquote(parts.path).lstrip('/')) if parts.path.startswith('/') else (page.parent / unquote(parts.path))
-            if not (target.is_file() or (target / 'index.html').is_file()):
+            if not target_exists(root, page, url):
                 errors.add(f'{page.relative_to(root)}: {url}')
     for error in sorted(errors):
         print(error)

@@ -5,6 +5,11 @@ collection: portfolio
 related_publications:
   - /publication/2025-Biophys-Tau
   - /publication/2024-JCTC-PTM
+content_updated: "2026-12-17"
+research_question: "How do phosphorylation and phosphomimetic changes affect protein interactions and dynamics?"
+approach_summary: "Molecular simulations and analysis of contacts, conformational ensembles, and chemical-shift observables."
+evidence_summary: "Published p53 and Tau studies provide system-specific examples. They do not establish a universal effect of phosphorylation."
+description: "How do phosphorylation and phosphomimetic changes affect protein interactions and dynamics? Molecular simulations and analysis of contacts, conformational ensembles, and chemical-shift observables."
 ---
 
 ## Project Goal: Characterizing the Structural and Dynamic Consequences of Phosphorylation

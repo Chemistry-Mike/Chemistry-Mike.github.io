@@ -21,14 +21,15 @@ redirect_from:
   </div>
   <figure class="hero-art hero-slideshow" aria-label="Research illustrations" aria-roledescription="carousel">
     <div class="hero-slides">
-      {% for slide in site.data.hero_images %}
-      <img class="hero-slide{% if forloop.first %} is-active{% endif %}" src="{{ '/images/' | append: slide.image | relative_url }}" alt="{{ slide.alt | escape }}"{% if forloop.first %} fetchpriority="high"{% else %} aria-hidden="true"{% endif %}>
+      {% for slide in site.data.hero_images %}{% assign slide_preview = site.data.image_previews[slide.image] | default: slide.image %}
+      <img class="hero-slide{% if forloop.first %} is-active{% endif %}" src="{{ '/images/' | append: slide_preview | relative_url }}" alt="{{ slide.alt | escape }}"{% if forloop.first %} fetchpriority="high"{% else %} aria-hidden="true"{% endif %}>
       {% endfor %}
     </div>
+    <p class="sr-only" data-slide-status role="status" aria-live="polite" aria-atomic="true"></p>
     <div class="hero-slide-controls" hidden>
-      <button type="button" data-slide="previous" aria-label="Previous research illustration">←</button>
+      <button type="button" data-slide="previous" aria-label="Previous research illustration">Previous</button>
       <button type="button" data-slide="pause">Pause slideshow</button>
-      <button type="button" data-slide="next" aria-label="Next research illustration">→</button>
+      <button type="button" data-slide="next" aria-label="Next research illustration">Next</button>
     </div>
   </figure>
 </section>
@@ -43,9 +44,9 @@ redirect_from:
     <p>My research focuses on less-explored areas of pharmacology: diving into the dark proteome through intrinsically disordered proteins, seeking matches for orphan nuclear receptors, and devising new therapeutic strategies by mimicking protein interactions through peptidomimetics.</p>
   </div>
   <div class="theme-grid home-project-grid">
-    {% for theme in site.data.research %}
+    {% for theme in site.data.research %}{% assign theme_preview = site.data.image_previews[theme.image] | default: theme.image %}
     <a class="theme-card theme-card-illustrated" href="{{ '/research/' | relative_url }}#{{ theme.title | slugify }}">
-      <div class="theme-illustration"><img src="{{ '/images/' | append: theme.image | relative_url }}" alt="" loading="lazy"></div>
+      <div class="theme-illustration"><img src="{{ '/images/' | append: theme_preview | relative_url }}" alt="" loading="lazy"></div>
       <div class="theme-copy"><h3>{{ theme.title }}</h3><p>{{ theme.description }}</p><span class="text-link">Explore the research →</span></div>
     </a>
     {% endfor %}
@@ -62,12 +63,18 @@ redirect_from:
   </div>
 </section>
 
+
+<section class="home-section" aria-labelledby="expertise-title">
+  <div class="section-heading"><div><p class="eyebrow">Expertise for pharmaceutical research</p><h2 id="expertise-title">From molecular questions<br>to useful evidence.</h2></div><a class="action secondary" href="{{ '/files/Michael-Bakker-CV.pdf' | relative_url }}" download>Download CV (PDF)</a></div>
+  <div class="theme-grid">{% for skill in site.data.expertise %}<article class="note-card"><h3>{{ skill.title }}</h3><p>{{ skill.description }}</p><a class="text-link" href="{{ skill.evidence | relative_url }}">{{ skill.label }}</a></article>{% endfor %}</div>
+</section>
+
 <section class="home-section" aria-labelledby="papers-title">
   <div class="section-heading">
     <div><p class="eyebrow">Selected work</p><h2 id="papers-title">From simulations<br>to published insights.</h2></div>
     <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications →</a>
   </div>
-  {% assign selected = '2025-Biophys-Tau,2024-JCIM-Clustering,2022-PCCP-ADMA' | split: ',' %}
+  {% assign selected = '2026-Biophys-p53-PRD,2025-Biophys-Tau,2024-JCIM-Clustering' | split: ',' %}
   {% for id in selected %}{% for paper in site.publications %}{% if paper.path contains id %}{% include publication-row.html paper=paper %}{% endif %}{% endfor %}{% endfor %}
 </section>
 

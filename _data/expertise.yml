@@ -1,0 +1,12 @@
+- title: Molecular recognition
+  description: Investigating receptor interfaces, binding partners, and peptide-inspired strategies for challenging pharmaceutical targets.
+  evidence: /portfolio/Deorphanizing-NR2F6/
+  label: Explore receptor research
+- title: Protein dynamics & validation
+  description: Molecular dynamics and comparison with NMR observables to characterize disordered regions and molecular ensembles.
+  evidence: /portfolio/P7-P53/
+  label: Explore protein dynamics
+- title: Data analysis & machine learning
+  description: Dimensionality reduction, clustering, and quantitative analysis to turn complex simulation data into interpretable models.
+  evidence: /portfolio/P4-DR/
+  label: Explore computational methods
