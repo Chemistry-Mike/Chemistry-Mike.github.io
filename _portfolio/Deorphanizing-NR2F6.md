@@ -4,6 +4,11 @@ collection: portfolio
 nav_section: Research
 redirect_from:
   - /portfolio/NR2F6-PROTAC/
+content_updated: "2026-12-17"
+research_question: "Which binding partners and recognition features could help deorphanize NR2F6?"
+approach_summary: "Molecular modeling of potential binding partners and receptor recognition."
+evidence_summary: "Ongoing research direction. The public page does not claim that an endogenous ligand or validated drug has been identified."
+description: "Which binding partners and recognition features could help deorphanize NR2F6? Molecular modeling of potential binding partners and receptor recognition."
 ---
 
 ## Research focus

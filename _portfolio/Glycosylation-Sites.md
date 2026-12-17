@@ -4,6 +4,11 @@ collection: portfolio
 nav_section: Research
 redirect_from:
   - /portfolio/Peptide-Cleavage/
+content_updated: "2026-12-17"
+research_question: "How should glycosylation sites be considered in peptidomimetic interaction design?"
+approach_summary: "Exploring glycosylation-site context within protein-interaction modeling."
+evidence_summary: "Ongoing research direction; no experimental glycosylation or efficacy results are asserted."
+description: "How should glycosylation sites be considered in peptidomimetic interaction design? Exploring glycosylation-site context within protein-interaction modeling."
 ---
 
 ## Research focus

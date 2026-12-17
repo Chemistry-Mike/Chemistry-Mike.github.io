@@ -93,3 +93,13 @@ python3 scripts/check_site.py _site
 The QR check uses ImageMagick `convert` to read the supplied pristine, axis-aligned version-5/M PNGs. It decodes their URL payloads and compares them exactly with the manifest; it is not a general camera decoder or a printed-poster scan test.
 
 After merging and deployment, open both HTTPS routes and test images/downloads on a phone, then scan each QR at its intended printed size (roughly 30–40 mm including the white quiet zone). Do not finalize poster printing until both destinations are live and public. A local source/data check does not verify live deployment or mobile rendering.
+
+## December 2026 improvements
+
+- Project briefs use `research_question`, `approach_summary`, `evidence_summary`, and `content_updated` front matter. `status_as_of` dates a scientific status separately from editorial changes.
+- Expertise cards are maintained in `_data/expertise.yml`.
+- Publication filters use `publication_theme` and `first_author`. Citation downloads are in `files/citations/`; update them when adding papers.
+- The concise CV is `files/Michael-Bakker-CV.pdf`; its editable LaTeX source is alongside it. Build with `pdflatex`, with temporary output outside the checkout.
+- `_data/image_previews.json` selects WebP display copies in `images/previews/`. Original scientific figures and poster checksums are preserved.
+- `.github/workflows/site-checks.yml` runs the Jekyll build, internal-link checks, scientific data checks, and QR validation on pushes and pull requests.
+- Scholar metrics remain the October 15 author-supplied snapshot; no new citation count or publication acceptance has been inferred.

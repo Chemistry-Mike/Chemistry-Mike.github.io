@@ -272,3 +272,15 @@ p { text-align: left; }
  .poster-study .section-intro h1 { font-size: 34px; }
  .poster-study-links { padding: 20px; }
 }
+.project-brief { padding: 26px; border: 1px solid var(--qp-line); border-radius: 12px; background: var(--qp-surface); margin: 30px 0; }
+.project-brief h2 { margin-top: 0; }
+.project-brief dl div { margin: 18px 0; }
+.project-brief dd { margin: 8px 0; color: var(--qp-muted); }
+.review-date, .cv-download p { color: var(--qp-muted); font-size: 14px; }
+.publication-filters:not([hidden]) { display: flex; flex-wrap: wrap; gap: 18px; align-items: end; padding: 22px; background: var(--qp-surface); border-radius: 12px; }
+.publication-filters label { display: flex; flex-direction: column; font-size: 14px; gap: 8px; }
+.publication-filters input, .publication-filters select, .publication-filters button { background: var(--qp-bg); color: #f0f6ff; border: 1px solid var(--qp-line); padding: 12px; border-radius: 6px; font-size: 16px; max-width: 100%; }
+.publication-filters .filter-checkbox { flex-direction: row; align-items: center; }
+.publication-row[hidden] { display: none; }
+@media (max-width: 700px) { .site-header nav a { font-size: 20px; } .publication-filters label { width: 100%; } .hero-slide-controls:not([hidden]) { flex-wrap: wrap; } }
+@media print { .site-header, .cv-download, .skip-link { display: none; } body, html { background: white; color: black; } }

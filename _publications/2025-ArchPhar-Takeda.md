@@ -17,6 +17,7 @@ authors:
   - "Petr Pávek"
   - "Jurjen Duintjer Tebbens"
   - "Jan Zitko"
+publication_theme: "Drug discovery"
 ---
 
 [See Publication Here.](https://pubmed.ncbi.nlm.nih.gov/39801251/)

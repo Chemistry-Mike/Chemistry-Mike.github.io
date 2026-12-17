@@ -14,6 +14,8 @@ redirect_from:
 <div class="about-profile"><img src="{{ '/images/ConferenceImage2.png' | relative_url }}" alt="Michael Bakker" width="160" height="160"><div><h2>Michael Bakker, B.Sc., M.Sc., Ph.D.</h2><p>I am a postdoctoral researcher at Charles University in the Czech Republic, working at the intersection of computational chemistry, structural biology, and machine learning. My research focuses on protein dynamics, intrinsically disordered regions, and molecular recognition.</p><p><a href="mailto:{{ site.author.email }}">Email</a> · <a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="{{ site.author.orcid }}">ORCID</a></p></div></div>
 
 
+<div class="cv-download"><a class="action" href="{{ '/files/Michael-Bakker-CV.pdf' | relative_url }}" download>Download concise CV (PDF)</a><p>Two-page industry-focused CV · Prepared December 17, 2026. Full academic record below.</p></div>
+
 Education
 ======
 * B.S. in Chemistry (cum laude), Missouri State University, 2018

@@ -36,6 +36,8 @@ document.querySelectorAll('.hero-slideshow').forEach(function (carousel) {
       slides[next].classList.add('is-active');
       slides[next].removeAttribute('aria-hidden');
       current = next;
+      var status = carousel.querySelector("[data-slide-status]");
+      if (status && paused) status.textContent = "Image " + (current + 1) + " of " + slides.length + ": " + slides[current].alt;
       break;
     }
   }
@@ -53,5 +55,29 @@ document.querySelectorAll('.hero-slideshow').forEach(function (carousel) {
   function updateMotionPreference() { paused = motionPreference.matches; schedule(); }
   if (motionPreference.addEventListener) motionPreference.addEventListener('change', updateMotionPreference);
   else motionPreference.addListener(updateMotionPreference);
+  carousel.addEventListener("focusin", function () { paused = true; schedule(); });
   schedule();
 });
+
+var filters = document.querySelector('[data-publication-filters]');
+if (filters) {
+  var entries = Array.from(document.querySelectorAll('[data-publication-list] [data-publication]'));
+  function updatePublications() {
+    var count = 0;
+    entries.forEach(function (entry) {
+      var match = (!filters.elements.year.value || entry.dataset.year === filters.elements.year.value) &&
+        (!filters.elements.theme.value || entry.dataset.theme === filters.elements.theme.value) &&
+        (!filters.elements.first.checked || entry.dataset.firstAuthor === 'true') &&
+        entry.dataset.search.toLowerCase().includes(filters.elements.query.value.trim().toLowerCase());
+      entry.hidden = !match; if (match) count++;
+    });
+    document.querySelector('[data-publication-count]').textContent = count + ' of ' + entries.length + ' publications';
+    document.querySelector('[data-publication-empty]').hidden = count !== 0;
+  }
+  filters.hidden = false;
+  filters.addEventListener('input', updatePublications);
+  filters.addEventListener('change', updatePublications);
+  filters.addEventListener('reset', function () { setTimeout(updatePublications, 0); });
+  filters.addEventListener('submit', function (event) { event.preventDefault(); });
+  updatePublications();
+}

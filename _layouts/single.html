@@ -54,6 +54,7 @@ layout: default
       {% endunless %}
 
       {% include project-publications.html %}
+      {% if page.collection == "portfolio" %}{% include project-brief.html %}{% endif %}
 
       <section class="page__content" itemprop="text">
         {{ content }}

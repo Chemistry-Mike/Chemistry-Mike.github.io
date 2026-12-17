@@ -1,0 +1,7 @@
+{% if page.research_question %}
+<section class="project-brief" aria-labelledby="project-brief-title">
+  <h2 id="project-brief-title">Project at a glance</h2>
+  <dl><div><dt>Research question</dt><dd>{{ page.research_question }}</dd></div><div><dt>Approach</dt><dd>{{ page.approach_summary }}</dd></div><div><dt>Evidence & current scope</dt><dd>{{ page.evidence_summary }}</dd></div></dl>
+  {% if page.content_updated %}<p class="review-date">Page updated <time datetime="{{ page.content_updated }}">{{ page.content_updated | date: '%B %-d, %Y' }}</time>.{% if page.status_as_of %} Publication status last supplied <time datetime="{{ page.status_as_of }}">{{ page.status_as_of | date: '%B %-d, %Y' }}</time>.{% endif %}</p>{% endif %}
+</section>
+{% endif %}

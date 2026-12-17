@@ -5,6 +5,11 @@ collection: portfolio
 related_publications:
   - /publication/2022-PCCP-ADMA
   - /publication/2024-JCIM-Clustering
+content_updated: "2026-12-17"
+research_question: "How can computational NMR predictions become more tractable for flexible biomolecules?"
+approach_summary: "Combining molecular dynamics, fragmentation, quantum chemistry, and ensemble selection."
+evidence_summary: "The linked publications assess accuracy and computational efficiency for the systems studied; the trade-offs require target-specific validation."
+description: "How can computational NMR predictions become more tractable for flexible biomolecules? Combining molecular dynamics, fragmentation, quantum chemistry, and ensemble selection."
 ---
 
 ## Project Goal: Accelerating Quantum Accuracy for Dynamic Biomolecules

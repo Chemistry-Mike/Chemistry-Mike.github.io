@@ -12,6 +12,7 @@ doi: "10.3390/en17102433"
 authors:
   - "Michael J. Bakker"
   - "Matthew R. Siebert"
+publication_theme: "Sustainable chemistry"
 ---
 
 [See Publication Here.](https://www.mdpi.com/1996-1073/17/10/2433)
