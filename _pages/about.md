@@ -49,7 +49,7 @@ redirect_from:
     <p class="eyebrow">Michael Bakker · B.Sc., M.Sc., Ph.D.</p>
     <h2 id="contact-title">Let’s connect.</h2>
     <p>I’m a postdoctoral researcher at Charles University in the Czech Republic, with ongoing collaborations with researchers in Germany, Sweden, and the United States. Interested in bioinformatics, pharmaceutical modeling, or protein dynamics? Get in touch to discuss ideas and potential collaborations.</p>
-    <div class="actions"><a class="action" href="mailto:{{ site.author.email }}">Get in touch ↗</a><a class="action secondary" href="{{ '/cv/' | relative_url }}">About me & CV →</a></div>
+    <div class="actions"><a class="action" href="mailto:{{ site.author.email }}">Get in touch ↗</a><a class="action secondary" href="{{ '/cv/' | relative_url }}">View CV →</a></div>
   </div>
 </section>
 
@@ -70,8 +70,8 @@ redirect_from:
 
 <section class="home-section" aria-labelledby="writing-title">
   <div class="section-heading">
-    <div><p class="eyebrow">Skills in practice</p><h2 id="writing-title">Skills & experience.</h2></div>
-    <a class="text-link" href="{{ '/skills/' | relative_url }}">Explore skills & experience</a>
+    <div><p class="eyebrow">Skills in practice</p><h2 id="writing-title">Skills.</h2></div>
+    <a class="text-link" href="{{ '/skills/' | relative_url }}">Explore skills</a>
   </div>
   <div class="theme-grid">
     {% for post in site.posts limit:2 %}

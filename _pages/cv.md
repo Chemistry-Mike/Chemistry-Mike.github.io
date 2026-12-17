@@ -1,8 +1,8 @@
 ---
 layout: showcase
-title: "About & CV"
+title: "CV"
 kicker: Michael Bakker
-nav_section: About & CV
+nav_section: CV
 permalink: /cv/
 author_profile: true
 redirect_from:

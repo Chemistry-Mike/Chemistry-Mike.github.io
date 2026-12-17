@@ -3,7 +3,7 @@ layout: showcase
 title: Molecular visualization tools
 kicker: Reproducible workflows
 permalink: /tools/
-nav_section: Skills & Experience
+nav_section: Skills
 description: Practical PyMOL scripts, requirements, usage examples, and links to research data.
 ---
 ## Before you start
