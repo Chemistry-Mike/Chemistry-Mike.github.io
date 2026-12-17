@@ -19,6 +19,8 @@ ROUTES = {
     'short-md-pipeline': '/research/p53-gsm-short-md-pipeline/',
 }
 
+VOID_ELEMENTS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -33,7 +35,7 @@ class Page(HTMLParser):
         self.figure_count = 0
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
-        if tag not in {'img', 'br', 'hr', 'meta', 'link', 'input', 'source', 'wbr'}:
+        if tag not in VOID_ELEMENTS:
             self.stack.append(tag)
         if 'id' in attrs:
             assert attrs['id'] not in self.ids, 'Duplicate HTML ID'
@@ -50,6 +52,11 @@ class Page(HTMLParser):
             if self.table: self.tables[self.table] = []
         if tag == 'tr' and self.table: self.row = []
         if tag in ('td', 'th') and self.row is not None: self.cell = ''
+    def handle_startendtag(self, tag, attributes):
+        self.handle_starttag(tag, attributes)
+        if tag not in VOID_ELEMENTS:
+            self.handle_endtag(tag)
+
     def handle_data(self, value):
         if self.cell is not None: self.cell += value
     def handle_endtag(self, tag):

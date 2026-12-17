@@ -5,3 +5,6 @@ _site/
 vendor/
 .sass-cache/
 .jekyll-cache/
+
+__pycache__/
+*.pyc
